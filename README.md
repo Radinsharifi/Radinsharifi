@@ -1,53 +1,19 @@
-# Hi, I'm Radin 👋
+# 💫 About Me:
+💻 Full Stack Developer | Currently working on real-world Django projects<br>
+⚙ Tech lover | Building practical systems with Python & Django
 
-**Full Stack Developer** | Django & Python Enthusiast
+## 🌐 Socials:
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/Radinsharifi)
 
-I build practical web applications with a strong focus on backend development using Django.  
-I enjoy working on real-world systems — from logistics and tourism platforms to AI-powered tools.
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
----
-
-### 🛠️ Tech Stack
-
-**Backend**
-- Python, Django, Django REST Framework
-- PostgreSQL / MySQL / SQLite
-- Authentication, Custom User Models, Admin customization
-
-**Frontend**
-- HTML, CSS, JavaScript
-- Django Templates
-- PWA
-
-**Tools & Others**
-- Git & GitHub
-- python-decouple, Pillow, django-import-export
-- Google Gemini AI integration
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Radinsharifi&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=Radinsharifi&theme=radical&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Radinsharifi&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://visitcount.itsvg.in/api?id=Radinsharifi&icon=2&color=0)](https://visitcount.itsvg.in)
 
-### 🚀 Featured Projects
-
-| Project | Description | Tech |
-|---------|-------------|------|
-| **[Anibar](https://github.com/Rad-developer8/anibar)** | Logistics & Freight Management System (Shipments, Manifests, Invoices) | Django, Complex Models |
-| **[Kafna](https://github.com/Rad-developer8/kafna)** | AI-powered Career Assessment Platform | Django + Google Gemini |
-| **[Sinavaland](https://github.com/Rad-developer8/Sinavaland)** | Tourism Platform (Accommodations, Tours, Marketplace) | Django + PWA |
-
----
-
-### 📈 What I'm currently working on
-
-- Improving and polishing my logistics system (Anibar)
-- Adding better documentation and deployment to my projects
-- Learning more about clean architecture and scalable Django apps
-
----
-
-### 📫 Connect with me
-
-- GitHub: [Radinsharifi](https://github.com/Radinsharifi)
-
----
-
-⭐️ From [Radinsharifi](https://github.com/Radinsharifi)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
