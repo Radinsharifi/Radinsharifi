@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Radin 👋
 
-<!--
-**Radinsharifi/Radinsharifi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full Stack Developer** | Django & Python Enthusiast
 
-Here are some ideas to get you started:
+I build practical web applications with a strong focus on backend development using Django.  
+I enjoy working on real-world systems — from logistics and tourism platforms to AI-powered tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+
+**Backend**
+- Python, Django, Django REST Framework
+- PostgreSQL / MySQL / SQLite
+- Authentication, Custom User Models, Admin customization
+
+**Frontend**
+- HTML, CSS, JavaScript
+- Django Templates
+- PWA
+
+**Tools & Others**
+- Git & GitHub
+- python-decouple, Pillow, django-import-export
+- Google Gemini AI integration
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---------|-------------|------|
+| **[Anibar](https://github.com/Rad-developer8/anibar)** | Logistics & Freight Management System (Shipments, Manifests, Invoices) | Django, Complex Models |
+| **[Kafna](https://github.com/Rad-developer8/kafna)** | AI-powered Career Assessment Platform | Django + Google Gemini |
+| **[Sinavaland](https://github.com/Rad-developer8/Sinavaland)** | Tourism Platform (Accommodations, Tours, Marketplace) | Django + PWA |
+
+---
+
+### 📈 What I'm currently working on
+
+- Improving and polishing my logistics system (Anibar)
+- Adding better documentation and deployment to my projects
+- Learning more about clean architecture and scalable Django apps
+
+---
+
+### 📫 Connect with me
+
+- GitHub: [Radinsharifi](https://github.com/Radinsharifi)
+
+---
+
+⭐️ From [Radinsharifi](https://github.com/Radinsharifi)
