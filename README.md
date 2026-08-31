@@ -20,12 +20,6 @@
 ![MySQL](https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge\&logo=mysql\&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge\&logo=git\&logoColor=white)
 
-# 📊 GitHub Stats:
 
-![](https://github-readme-stats.vercel.app/api?username=Radinsharifi\&theme=transparent\&hide_border=true\&include_all_commits=true\&count_private=true)<br/>
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=Radinsharifi\&theme=transparent\&hide_border=true)<br/>
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Radinsharifi\&theme=transparent\&hide_border=true\&include_all_commits=true\&count_private=true\&layout=compact)
 
 ---
