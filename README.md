@@ -7,7 +7,7 @@
 
 ## 🌐 Connect:
 
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github\&logoColor=white)](https://github.com/Radinsharifi)
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rad.sharifi85@gmail.com)
 
 # 💻 Tech Stack:
 
