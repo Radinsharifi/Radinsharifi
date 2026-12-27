@@ -3,7 +3,6 @@
 💻 Junior Full-Stack Developer with a focus on Python & Django<br>
 ⚙ Experience building and maintaining practical Django-based web applications<br>
 🔧 Interested in backend development, software engineering, networking, and infrastructure<br>
-🌱 Currently strengthening my Python fundamentals and building increasingly capable software systems
 
 ## 🌐 Connect:
 
